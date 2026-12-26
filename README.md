@@ -21,11 +21,11 @@
 
 💻 Interested in building backend applications and REST APIs.
 
-🌱 Currently learning **FastAPI, PostgreSQL, REST APIs and DSA**.
+🌱 Currently learning **FastAPI, PostgreSQL, REST APIs, Ai Engineering and DSA**.
 
 🚀 Exploring backend engineering and AI-powered applications.
 
-📍 Tamil Nadu, India.
+📍 Madurai,Tamil Nadu, India.
 
 📫 Reach me at: [**prithvisanjeevan20@gmail.com**](mailto:prithvisanjeevan20@gmail.com)
 
